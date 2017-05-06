@@ -43,7 +43,7 @@ const todoist = new TodoistAPI();
     });
   }
   ```
-  * :seven: the response should include the access token, set it into todoist-js instance and you can start working with Todoist API v7.
+  * :seven: the response should include the access token, set it into todoist-js instance and you can start working with Todoist API v7 🙌 
   ```javascript
   // auth_code come from step 5
   exchangeToken(auth_code).then((response) => {
@@ -51,4 +51,4 @@ const todoist = new TodoistAPI();
   });
   ```
 
-<< Example codes are simplified for readability reasons >>
+👉 Example codes are simplified for readability reasons 👈
