@@ -3,7 +3,7 @@ You have 3 ways to get an **access token**.
 #### Quick start:
 - login into [Todoist web](https://todoist.com).
 - Go to `Todoist settings` under config menu (top right gear icon).
-- Select `Account` tab.
+- Select `Integrations` tab.
 - Copy the `API token` value and use it with todoist-js new instance.
 
 #### Development set-up:
